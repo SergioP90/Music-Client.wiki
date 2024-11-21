@@ -1,0 +1,1 @@
+The program will use an SQL Lite database inside a file to link songs inside a blob storage. These will be classified then in albums, artists and custom playlist that can be created.
